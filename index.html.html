@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canton Sealcoating Pros | Driveway & Asphalt Protection</title>
+  <meta name="description" content="Canton Sealcoating Pros provides professional driveway and parking lot sealcoating, crack filling, and asphalt maintenance in Canton, Ohio and surrounding areas.">
+  <style>
+    :root {
+      --bg-dark: #111316;
+      --bg-card: #181b20;
+      --accent: #f6a800;
+      --accent-soft: #ffe4a3;
+      --text-main: #f5f5f5;
+      --text-muted: #a3a7b3;
+      --border-subtle: #2a2f3a;
+      --danger: #e45757;
+      --success: #2ecc71;
+      --radius-xl: 18px;
+      --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #20232b, #05060a);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 18px 18px 48px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0 18px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #ffffff, #f6a800);
+      box-shadow: 0 0 18px rgba(246, 168, 0, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: #171717;
+      font-size: 20px;
+    }
+
+    .logo-text-main {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      font-size: 18px;
+      text-transform: uppercase;
+    }
+
+    .logo-text-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .header-contact {
+      text-align: right;
+      font-size: 13px;
+    }
+
+    .header-phone {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 999px;
+      border: 1px solid rgba(246, 168, 0, 0.4);
+      background: rgba(246, 168, 0, 0.09);
+      padding: 4px 10px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--accent-soft);
+      margin-bottom: 12px;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--success);
+      box-shadow: 0 0 8px rgba(46, 204, 113, 0.8);
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 26px;
+      align-items: center;
+    }
+
+    .hero-left h1 {
+      font-size: clamp(26px, 4vw, 34px);
+      margin-bottom: 12px;
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+      max-width: 480px;
+      margin-bottom: 18px;
+    }
+
+    .hero-highlight {
+      color: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    .hero-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin: 16px 0 22px;
+      font-size: 13px;
+    }
+
+    .hero-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      color: var(--text-muted);
+    }
+
+    .hero-list-icon {
+      width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(246, 168, 0, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f6a800, #f87400);
+      color: #171717;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .hero-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    /* Quote Card */
+    .hero-right {
+      background: radial-gradient(circle at top left, #262a33, #101218);
+      border-radius: var(--radius-xl);
+      padding: 18px 18px 20px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(255, 255, 255, 0.02);
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .card-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .estimate-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+    }
+
+    .field label {
+      color: var(--text-muted);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      background: #0c0e12;
+      border-radius: 9px;
+      border: 1px solid var(--border-subtle);
+      padding: 7px 9px;
+      font-size: 13px;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: #5e6573;
+    }
+
+    .field textarea {
+      min-height: 60px;
+      resize: vertical;
+    }
+
+    .estimate-footer {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .estimate-tagline {
+      color: var(--accent-soft);
+      font-size: 11px;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 40px;
+    }
+
+    .section-heading {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      max-width: 620px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      padding: 14px 14px 16px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .card h3 {
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .card p {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(246, 168, 0, 0.45);
+      margin-bottom: 6px;
+      color: var(--accent-soft);
+    }
+
+    .price {
+      font-size: 13px;
+      margin-top: 8px;
+      color: var(--accent-soft);
+      font-weight: 500;
+    }
+
+    .price span {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .list-check {
+      list-style: none;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .list-check li {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+
+    .check-icon {
+      font-size: 12px;
+      margin-top: 1px;
+    }
+
+    /* Service area + footer */
+    .service-area {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 20px;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 11px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 800px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      .header-contact {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-mark">C</div>
+        <div>
+          <div class="logo-text-main">Canton Sealcoating Pros</div>
+          <div class="logo-text-sub">Asphalt • Driveways • Lots</div>
+        </div>
+      </div>
+      <div class="header-contact">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Free Same-Day Estimates
+        </div>
+        <div class="header-phone">(234) 716-8530</div>
+        <div style="font-size: 12px; color: var(--text-muted);">Serving Canton & Northeast Ohio</div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-left">
+          <h1>Protect Your Asphalt. Boost Your Curb Appeal.</h1>
+          <p class="hero-subtitle">
+            <span class="hero-highlight">Canton Sealcoating Pros</span> provides professional driveway & small parking lot sealcoating,
+            crack filling, and asphalt maintenance for homeowners and businesses in Northeast Ohio.
+          </p>
+
+          <ul class="hero-list">
+            <li>
+              <div class="hero-list-icon">✓</div>
+              <div>Driveway sealcoating & crack repair</div>
+            </li>
+            <li>
+              <div class="hero-list-icon">✓</div>
+              <div>Small parking lots & private lanes</div>
+            </li>
+            <li>
+              <div class="hero-list-icon">✓</div>
+              <div>Oil stain treatment & patch work</div>
+            </li>
+            <li>
+              <div class="hero-list-icon">✓</div>
+              <div>Locally owned in Canton, OH</div>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="document.getElementById('name').focus();">
+              Get a Free Estimate
+            </button>
+            <a href="tel:+12347168530" class="btn btn-outline">
+              Call Now: (234) 716-8530
+            </a>
+          </div>
+          <p class="hero-note">Most driveways sealed in a single day (weather permitting).</p>
+        </div>
+
+        <!-- Quote Card -->
+        <aside class="hero-right">
+          <div class="card-title">Request Your Free Estimate</div>
+          <div class="card-sub">Fill this out and we’ll text or call you back with pricing.</div>
+
+          <form action="https://formsubmit.co/jackmack093@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Canton Sealcoating Pros Estimate Request" />
+            <input type="hidden" name="_captcha" value="false" />
+            <div class="estimate-grid">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="John Smith" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" type="tel" placeholder="(234) 716-8530" />
+              </div>
+              <div class="field">
+                <label for="city">City</label>
+                <input id="city" type="text" placeholder="Canton, OH" />
+              </div>
+              <div class="field">
+                <label for="size">Driveway Size</label>
+                <select id="size">
+                  <option>Under 1,000 sq ft</option>
+                  <option>1,000–2,000 sq ft</option>
+                  <option>2,000–4,000 sq ft</option>
+                  <option>Parking lot / other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="service">Service Needed</label>
+              <select id="service">
+                <option>Sealcoating only</option>
+                <option>Sealcoating + crack filling</option>
+                <option>Sealcoating + patch repair</option>
+                <option>Parking lot / commercial</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="details">Notes (optional)</label>
+              <textarea id="details" placeholder="Tell us about stains, cracks, or problem areas."></textarea>
+            </div>
+
+            <div style="margin-top: 10px;">
+              <button type="button" class="btn btn-primary" style="width: 100%;">
+                Submit Request (demo only)
+              </button>
+            </div>
+
+            <div class="estimate-footer">
+              <span class="estimate-tagline">No spam, no pressure — just straightforward pricing.</span>
+              <span>We typically respond within one business day.</span>
+            </div>
+          </form>
+        </aside>
+      </section>
+
+      <!-- Services -->
+      <section id="services">
+        <h2 class="section-heading">Sealcoating & Asphalt Services</h2>
+        <p class="section-subtitle">
+          We focus on residential driveways and small commercial lots — keeping your asphalt darker, smoother, and protected
+          from sun, salt, and oil damage.
+        </p>
+
+        <div class="cards">
+          <div class="card">
+            <div class="pill">Most Popular</div>
+            <h3>Driveway Sealcoating</h3>
+            <p>
+              A professional coat of premium sealer that restores color, protects from weather, and extends the life of your
+              driveway.
+            </p>
+            <div class="price">Typical range: $250–$750 <span>(size & condition dependent)</span></div>
+            <ul class="list-check">
+              <li><span class="check-icon">✔</span><span>Thorough cleaning & edge prep</span></li>
+              <li><span class="check-icon">✔</span><span>Brush or spray application</span></li>
+              <li><span class="check-icon">✔</span><span>Clean lines along sidewalks & garage</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Crack Filling & Patch Repair</h3>
+            <p>
+              Stop water from getting under your asphalt. We fill major cracks and repair small potholes before they spread.
+            </p>
+            <div class="price">Add-on to sealcoating or standalone service</div>
+            <ul class="list-check">
+              <li><span class="check-icon">✔</span><span>Hot or cold crack filler options</span></li>
+              <li><span class="check-icon">✔</span><span>Localized patch repair where needed</span></li>
+              <li><span class="check-icon">✔</span><span>Helps prevent major future damage</span></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Small Lots & Private Lanes</h3>
+            <p>
+              Perfect for small businesses, churches, and private roads. Keep your property looking professional and safe.
+            </p>
+            <div class="price">Custom quotes available</div>
+            <ul class="list-check">
+              <li><span class="check-icon">✔</span><span>Flexible scheduling to avoid traffic</span></li>
+              <li><span class="check-icon">✔</span><span>Cones & tape-off included</span></li>
+              <li><span class="check-icon">✔</span><span>Line-striping referrals available</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Us -->
+      <section id="why-us">
+        <h2 class="section-heading">Why Canton Homeowners Choose Us</h2>
+        <p class="section-subtitle">
+          You don’t want a splash-and-dash job. We treat every driveway like it’s our own — with clear communication, clean
+          edges, and honest pricing.
+        </p>
+
+        <div class="cards">
+          <div class="card">
+            <h3>Owner on Every Job</h3>
+            <p>
+              You deal directly with the owner, not a random crew. We walk the property with you before and after the work.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Quality Materials</h3>
+            <p>
+              We use high-quality sealer and crack filler designed for Midwest weather — not watered-down bargain mix.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Straightforward Pricing</h3>
+            <p>
+              No surprise fees. You’ll know the price before we start, and we’ll explain exactly what’s included.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Careful Prep & Cleanup</h3>
+            <p>
+              Proper cleaning, edging, and taping means a crisp, professional look — and we leave your property tidy.
+            </p>
+          </div>
+        </div>
+
+        <div class="service-area">
+          <strong>Service Area:</strong> Canton, North Canton, Akron, Massillon, Alliance, and surrounding Northeast Ohio
+          communities.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Canton Sealcoating Pros. All rights reserved.</div>
+      <div>Call or text today for a free estimate: (234) 716-8530</div>
+    </footer>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
